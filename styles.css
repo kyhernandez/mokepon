@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
+body{
+    font-family: "Fredoka", sans-serif;
+    background-image: url('./assets/background.png');
+    background-size:cover;
+    
+    
+}
+#seleccionar-mascota{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.titulo{
+    color: white;
+    font-size: 36px;
+}
+.subtitulo{
+    color: white;
+    font-size: 20px;
+}
+.tarjetas, .tarjetas-ataques{
+    display: flex;
+    gap: 10px;
+
+}
+
+.tarjeta-de-mokepon{
+    width: 170px;
+    height: 100px;
+    background: #50589C;
+    padding: 10px;
+    box-sizing: border-box;
+    margin: 10px;
+    border: 1px solid hotpink;
+    border-radius: 20px;
+    display: flex;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+
+.tarjeta-de-mokepon img{
+    width: 60%;
+}
+
+#boton-mascota{
+    border-radius: 10px;
+    width: 121px;
+    height: 33px;
+    font-size:18px;
+    margin-top: 20px;
+    font-family: 'Fredoka';
+    border-color: transparent;
+    color: white;
+    background-color: #636CCB;
+}
+
+ input{
+    display: none;
+} 
+
+input:checked + label {
+    background-color: #6E8CFB;
+
+}
+#seleccionar-ataque{
+    flex-direction: column;
+    align-items: center;
+}
+
+.boton-de-ataque{
+    background-color: #50589C;
+    border-radius: 20px;
+    padding: 10px;
+    box-sizing: border-box;
+    border-color: transparent;
+    width: 130px;
+    color: white;
+    font-family: 'Fredoka';
+    font-size: 16px;
+
+}
+
+#mensajes{
+    width: 250px;
+    background: #6E8CFB;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    flex-direction: column;
+    text-align: center;
+}
+
+#boton-reiniciar{
+    border: transparent;
+    color: blue;
+    background: transparent;
+
+}
+
+.ataques{
+    display: grid;
+    grid-template-columns: 100px 100px;
+    text-align: center;
+}
+
+#vidaJugador, #vidaEnemigo{
+    font-size: 32px;
+    margin-bottom: 0;
+}
+
+.ataques-jugador, .ataques-enemigo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+} 
+
+
+@media (max-width: 480px){
+    .tarjetas, .tarjetas-ataques{
+        flex-direction: column;
+    }
+}
